@@ -181,7 +181,11 @@ In the Bond movies, [Q equips the agent for the job](https://www.youtube.com/wat
 
 For population questions, individual measurements and coded findings give us a wonderfully useful, occasionally [fuzzy telescope](https://science.nasa.gov/image-detail/m100/). Zoom in until the population is the one person sitting across the desk. **When n = 1, the narrative is king.**
 
-Remember [*Powers of Ten*](https://www.youtube.com/watch?v=0fKBhvDjuy0)? Charles and Ray Eames take us from a picnic in Chicago to the edge of the universe and back down into a hand. We want that same freedom to change scale in WebChart.
+Start with [*The Scale of the Universe 2*](https://www.youtube.com/watch?v=uaGEjrADGPA). We’re partial to this newer tour because it gives a truer sense of proportion at the subatomic scale.
+
+Then spare nine minutes for [*Powers of Ten*](https://www.youtube.com/watch?v=0fKBhvDjuy0), the 1977 classic Charles and Ray Eames made for IBM. Philip Morrison’s narration alone is worth the trip from a picnic in Chicago to the far reaches of the universe and back down to an atom in a sleeping man’s hand.
+
+For WebChart, the trick is the return trip. Can we get from a million sleep histories back to the sentence that tells us why one man is awake?
 
 Ten years from now, someone asks, **“Of the patients who averaged four hours of sleep or less, how many were staying awake to look after somebody else?”** Nobody thought to put *overnight caregiver* on the original eSheet. What tools would we give the agent?
 
