@@ -177,7 +177,17 @@ Our two questions about voices need to stay distinct across exam rooms. Our two 
 
 ## From EMR to AMR, with a little help from Q
 
-In the Bond movies, [Q equips the agent for the job](https://www.youtube.com/watch?v=2QXCWW--DlY). At MIE, we get to play Q. Sending 007 to read a million charts just to count how many people reported four hours of sleep would be a spectacularly expensive use of a secret agent.
+In the Bond movies, [Q is the quartermaster who equips 007 for the mission](https://www.youtube.com/watch?v=2QXCWW--DlY). At MIE, **we built Q, an agent that helps you create other agents or better equip the ones you already have.**
+
+Suppose we’d like a second pair of eyes before we close a visit. What might we ask Q for?
+
+> “Give us a tactful skeptic. Have it compare today’s draft with our follow-up eSheet. If we’ve missed a question that could change the plan, have it speak up while the patient is still here. Leave the note alone.”
+
+“Tactful skeptic” gives the agent a personality. Comparing the draft with the eSheet gives it a job. With Q, we choose the tools and AI models the agent can use, set a budget and decide where its authority ends. In this case, give it the tools to read the draft and the eSheet. Leave the pen in Q’s drawer.
+
+*Q is also a [component in mieweb/ui](https://ui.mieweb.org/?path=/docs/editors-q--docs). Open the [sample agent form](https://ui.mieweb.org/?path=/story/editors-q--agent-form) and select **Config Editor** to see the instructions in YAML. Yes, we built a form to equip the agent that helps us with our forms.*
+
+Why set a budget? Sending 007 to read a million charts just to count how many people reported four hours of sleep would be a spectacularly expensive use of a secret agent. Give 007 a way to ask the database for the count.
 
 For population questions, individual measurements and coded findings give us a wonderfully useful, occasionally [fuzzy telescope](https://science.nasa.gov/image-detail/m100/). Zoom in until the population is the one person sitting across the desk. **When n = 1, the narrative is king.**
 
@@ -187,7 +197,7 @@ Then spare nine minutes for [*Powers of Ten*](https://www.youtube.com/watch?v=0f
 
 For WebChart, the trick is the return trip. Can we get from a million sleep histories back to the sentence that tells us why one man is awake?
 
-Ten years from now, someone asks, **“Of the patients who averaged four hours of sleep or less, how many were staying awake to look after somebody else?”** Nobody thought to put *overnight caregiver* on the original eSheet. What tools would we give the agent?
+Ten years from now, someone asks, **“Of the patients who averaged four hours of sleep or less, how many were staying awake to look after somebody else?”** Nobody thought to put *overnight caregiver* on the original eSheet. How would we ask Q to equip an agent for that job?
 
 | The agent’s job | What Q puts in the bag |
 | --- | --- |
