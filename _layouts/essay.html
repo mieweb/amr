@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ site.title | escape }} · {{ site.author | escape }}</title>
+    <meta name="author" content="{{ site.author | escape }}">
+    <meta name="description" content="{{ site.description | escape }}">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="{{ site.title | escape }}">
+    <meta property="og:description" content="{{ site.description | escape }}">
+    <meta property="og:url" content="{{ '/' | absolute_url }}">
+    <link rel="canonical" href="{{ '/' | absolute_url }}">
+    <link rel="stylesheet" href="{{ '/assets/essay.css' | relative_url }}">
+    <link rel="icon" href="{{ '/assets/mallard.svg' | relative_url }}" type="image/svg+xml">
+  </head>
+  <body id="top">
+    <a class="skip" href="#essay">Skip to the essay</a>
+    <header>
+      <a href="https://github.com/mieweb">Medical Informatics Engineering</a>
+      <a class="jump" href="#contents">Contents ↓</a>
+      <a class="source" href="https://github.com/mieweb/amr">View on GitHub ↗</a>
+    </header>
+    <main>
+      {{ content }}
+    </main>
+    <footer>
+      <a href="https://github.com/mieweb/amr/blob/main/README.md">Read the Markdown on GitHub ↗</a>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>

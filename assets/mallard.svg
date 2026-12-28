@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 220" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Mallard on the water</title>
+  <defs>
+    <pattern id="feathers" width="7" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(8)">
+      <path d="M0 2q2-2 4 0t4 0" stroke="#746955" stroke-width=".8" opacity=".45"/>
+    </pattern>
+  </defs>
+  <g stroke="#859572" stroke-width="1.6">
+    <path d="M266 166Q255 102 225 79M277 161Q268 98 282 41M280 162Q290 125 313 99M284 160Q278 106 306 64"/>
+    <path d="M272 163Q256 116 243 112Q260 141 264 164M280 161Q289 98 319 85Q293 107 287 161" fill="#a4aa85"/>
+    <path d="M281 53l6-29M300 75l8-17" stroke="#986044" stroke-width="7"/>
+  </g>
+  <path d="M16 169q130-16 300-4-82 6-108 14-60 12-169-1" fill="#e2ebe3"/>
+  <g stroke="#2b7370" stroke-width="1.8">
+    <path d="M9 166h34m13 0q86-4 163 0h54m12 0h31M35 177l46-1m12 1 82-1m19 1h27m11 0h43M69 187h26m13 1q31-2 79 0m19-1h23M135 197h35" />
+  </g>
+  <g stroke="#243f40" stroke-width="2">
+    <path d="M81 92C76 112 35 135 66 162C92 172 190 169 220 164Q244 158 263 134L288 111Q271 117 240 116C191 93 154 104 122 93L116 78Z" fill="#dcd5bf"/>
+    <path d="M87 102Q128 100 145 121Q174 138 245 144Q230 163 200 166L86 168Z" fill="url(#feathers)" stroke="none"/>
+    <path d="M79 97C81 113 33 137 67 163Q88 167 111 166C132 143 124 113 119 95Z" fill="#a05232"/>
+    <path d="M63 133Q48 146 67 163Q79 166 97 166Q62 156 63 133" fill="#743f2f" stroke="none"/>
+    <path d="M210 123Q252 128 288 111L257 141L227 148" fill="#faf6e7"/>
+    <path d="M205 162Q236 140 263 137Q250 155 224 163Z" fill="#263f40"/>
+    <path d="M242 126Q267 117 260 106C254 99 248 109 255 111" stroke-width="4"/>
+    <path d="M112 112C131 88 191 96 226 112Q246 121 269 126Q250 136 209 140C149 149 111 136 112 112Z" fill="#ae9d7e"/>
+    <path d="M146 127Q188 128 230 119L252 127Q213 142 168 140Z" fill="#f7f2e5" stroke-width="1.4"/>
+    <path d="M161 129L224 123L238 128Q209 136 178 137Z" fill="#355e7c" stroke-width="1.4"/>
+    <path d="M113 112Q128 90 189 104L237 117Q211 123 178 126C154 129 116 129 113 112Z" fill="#b6ab92" stroke-width="1.5"/>
+    <path d="M123 108Q141 93 185 106L223 117Q172 127 156 124Q136 123 123 108Z" fill="url(#feathers)" stroke="none"/>
+    <path d="M79 104L78 91Q91 92 114 82L122 95Q108 110 79 104Z" fill="#fffdf1"/>
+    <path d="M78 97Q83 89 70 81Q51 67 65 46C79 24 115 28 123 47C132 64 112 76 119 89Q99 99 78 97Z" fill="#116259"/>
+    <path d="M62 65Q74 84 101 75Q116 69 125 56Q121 70 111 75Q83 85 118 89Q97 98 79 96Q82 85 71 81Z" fill="#0f4543" stroke="none"/>
+    <path d="M62 59C55 70 34 71 20 76Q13 80 25 84Q50 88 72 75Z" fill="#e5ae42"/>
+    <path d="M22 82Q39 82 65 74M50 74l4-1" stroke-width="1.5"/>
+    <circle cx="82" cy="56" r="5.2" fill="#172f30" stroke="#d7c695" stroke-width="1.5"/>
+    <circle cx="80.8" cy="54.5" r="1.35" fill="white" stroke="none"/>
+  </g>
+  <g stroke-width="1.5">
+    <path d="M71 49Q84 33 107 40M91 44Q100 42 110 48M93 70l8-3m-3 7 10-5" stroke="#619587"/>
+    <path d="M75 129l7-8m-10 18 9-8m7-6 6-7m-13 29 9-9m7 4 6-6m-7 15 6-6" stroke="#d18b5b"/>
+    <path d="M142 108q20 8 55 6m-42 4q17 3 41 0m-62-5q4 5 13 5" stroke="#716955"/>
+    <path d="M40 163h39m29 4h18m79-3h46m-57 8h55M64 171h24" stroke="#fcfbf6" stroke-width="3"/>
+  </g>
+</svg>

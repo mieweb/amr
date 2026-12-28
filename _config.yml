@@ -1,0 +1,11 @@
+title: From EMR to AMR
+description: How eSheets keep a patient’s story with the numbers, and what that makes possible in an agentic medical record.
+author: Doug Horner
+url: https://mieweb.github.io
+baseurl: /amr
+exclude:
+  - README.md
+kramdown:
+  input: GFM
+  hard_wrap: false
+  toc_levels: "2"
