@@ -130,7 +130,7 @@ nav a { display: block; padding: .58rem 0; border-bottom: 1px solid var(--rule);
   h3 { font-size: 1.1rem; }
   blockquote { font-size: 1.12rem; padding-left: 1rem; }
   article ul { padding-left: 1.35rem; }
-  table { font-size: .9rem; overflow-wrap: anywhere; }
+  table { font-size: .9rem; }
   th, td { padding: .65rem .5rem; }
   table:first-of-type td:first-child { white-space: nowrap; }
 }
